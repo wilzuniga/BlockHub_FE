@@ -14,7 +14,7 @@ class BlockHubWeb3Service {
         
         // Contract addresses - DIRECCIONES REALES DESPLEGADAS
         this.contracts = {
-            repoFactory: '0xE43A9e79b2231Ecf9a5C7Fee9d103Ca6845D90aE', // ✅ RepoFactory
+            repoFactory: '0x3BA1b6f32BeEf7572820D08F8d0B8aCf4F8cdE87', // ✅ RepoFactory
             poap: '0x4b74468BCC47b92ffE6BD98989afF558536Eb1Af' // ✅ POAP
         };
     }
